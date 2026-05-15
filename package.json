@@ -1,0 +1,17 @@
+{
+  "name": "backend-clinica-postgres",
+  "version": "1.0.0",
+  "description": "Backend médico con Fastify y PostgreSQL",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "latest",
+    "dayjs": "latest",
+    "dotenv": "latest",
+    "fastify": "latest",
+    "pg": "latest"
+  }
+}
